@@ -1,0 +1,42 @@
+{
+  "id": "subject-reportes.plantillas",
+  "ruta": "GET /reports",
+  "esperado": "fila `Morosos predial`",
+  "muta": "no",
+  "via": "núcleo /api/m (sesión interna semilla)",
+  "status": 200,
+  "ms": 10,
+  "body": {
+    "data": [
+      {
+        "id": "reports-_ad203f15c422470f",
+        "name": "Morosos predial",
+        "description": "Plantilla de morosos del predial.",
+        "is_active": true,
+        "state": null,
+        "ref": "plantilla-morosos-predial",
+        "search_field": null,
+        "created_by": null,
+        "custom_data": null,
+        "payload": null,
+        "created_at": "2026-12-06T19:15:43.845Z",
+        "updated_at": "2026-12-06T19:15:43.845Z",
+        "page_size": null,
+        "pdf_setting": null,
+        "related_model": "predio",
+        "html_content": "tipo de carga A, recaudadora 1, municipio 006, cuenta predial R000007",
+        "generated_report_name": null,
+        "excel_format": null,
+        "excel_sheet_name": null,
+        "feature_map_test": false
+      }
+    ],
+    "total_elementos": 1,
+    "message": "Ruta encontrada",
+    "fv_denied": [
+      "custom_data",
+      "payload"
+    ]
+  },
+  "sin_sesion_status": 401
+}

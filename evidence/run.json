@@ -1,0 +1,10 @@
+{
+  "feature": "reportes",
+  "action": "Launch con bun run local del commit 622664b contra el núcleo del stack de pruebas (127.0.0.1:3191) en :3214; Doctor (GET /health y /manifest de la app); Drive de las filas de solo lectura del mapa de features/reportes.md; Cleanup con SIGTERM a dev-local",
+  "result": "Doctor pasa (health ok/ready, technicalId subject-reportes). subject-reportes.plantillas GET /reports vía núcleo /api/m (sesión interna semilla): HTTP 200 (sin sesión HTTP 401); subject-reportes.hojas-pdf GET /reports-pdf-setting vía núcleo /api/m (sesión interna semilla): HTTP 200 (sin sesión HTTP 401). Pasa.",
+  "artifacts": [
+    "evidence/reportes/doctor.json",
+    "evidence/reportes/plantillas.json",
+    "evidence/reportes/hojas-pdf.json"
+  ]
+}
